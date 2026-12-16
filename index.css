@@ -4,17 +4,26 @@ body{
     font-family: 'Roboto', sans-serif;
     margin: 0;
 }
+
 header{
-    background: #5f29a3;
-    padding: 45px 0px;
-    border-radius: 10px;
+    background-color: #5f29a3;
+    padding: 45px 0;
 }
+
 h1{
-    
-    color:whitesmoke;
+    color: whitesmoke;
     font-size: 36px;
+    margin: 0;
 }
+
 h3{
     color: #d0aaff;
     font-size: 20px;
+    margin:0;
+}
+section{
+    padding: 45px 0 ;
+}
+.prpsneaker{
+    width : 100%;
 }
