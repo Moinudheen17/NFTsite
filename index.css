@@ -1,7 +1,17 @@
+/* 
+Challenge:
+1. Refactor the CSS to make it DRYer
+   by grouping selectors together where
+   possible.
+*/
+
 body{
     font-size: 16px;
     color: #2b283a;
     font-family: 'Roboto', sans-serif;
+    margin: 0;
+}
+h1,h2,h3{
     margin: 0;
 }
 
@@ -10,7 +20,6 @@ body{
 h1{
     color: whitesmoke;
     font-size: 36px;
-    margin: 0;
 }
 
 h2{
@@ -20,7 +29,6 @@ h2{
 h3{
     color: #d0aaff;
     font-size: 20px;
-    margin:0;
 }
 
 /* links */
@@ -30,24 +38,21 @@ a{
     text-decoration: underline dotted; 
 }
 
-a:hover{
+a:hover,a:active{
     color: #d4b44c;
 }
 
-a:active{
-    color: #d4b44c;
-}
 
 /* layout */
+header,section,footer{
+    padding: 45px 0;
+}
 
 header{
     background-color: #5f29a3;
-    padding: 45px 0;
 }
 
-section{
-    padding: 45px 0;
-}
+
 
 .section-two{
     color: whitesmoke;
@@ -72,9 +77,17 @@ section{
     width: 300px;
     border-radius: 4.6px;
 }
+
 footer{
-    font-size: 16px;
-    color:#5f29a3;
-    padding : 45px 0;
     text-align: center;
+    color: #5f29a3;
 }
+
+
+
+
+
+
+
+
+
