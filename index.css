@@ -6,9 +6,7 @@ body{
 }
 
 /* typography */
-p{
-    line-height: 23px;
-}
+
 h1, h3{
     margin: 0;
 }
@@ -33,7 +31,9 @@ Challenge:
    paragraph text to 23px;
 */
 
-
+p{
+    line-height: 23px;
+}
 
 
 /* links */
@@ -70,9 +70,6 @@ header, .section-two{
     width:100%;
 }
 
-section p{
-    line-height: 18.4px;
-}
 
 .section-two-image-container{
     display: flex;
