@@ -1,21 +1,17 @@
-/* 
-Challenge:
-1. Refactor the CSS to make it DRYer
-   by grouping selectors together where
-   possible.
-*/
-
 body{
     font-size: 16px;
     color: #2b283a;
     font-family: 'Roboto', sans-serif;
     margin: 0;
 }
-h1,h2,h3{
-    margin: 0;
-}
 
 /* typography */
+p{
+    line-height: 23px;
+}
+h1, h3{
+    margin: 0;
+}
 
 h1{
     color: whitesmoke;
@@ -31,6 +27,15 @@ h3{
     font-size: 20px;
 }
 
+/* 
+Challenge:
+1. Increase the line-height of the 
+   paragraph text to 23px;
+*/
+
+
+
+
 /* links */
 
 a{
@@ -38,25 +43,22 @@ a{
     text-decoration: underline dotted; 
 }
 
-a:hover,a:active{
+a:hover, a:active{
     color: #d4b44c;
 }
 
-
 /* layout */
-header,section,footer{
+
+header, section, footer{
     padding: 45px 0;
 }
 
-header{
+header, .section-two{
     background-color: #5f29a3;
 }
 
-
-
 .section-two{
     color: whitesmoke;
-    background-color: #5f29a3;
 }
 
 .container{
@@ -66,6 +68,10 @@ header{
 
 .main-image{
     width:100%;
+}
+
+section p{
+    line-height: 18.4px;
 }
 
 .section-two-image-container{
@@ -82,12 +88,3 @@ footer{
     text-align: center;
     color: #5f29a3;
 }
-
-
-
-
-
-
-
-
-
